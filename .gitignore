@@ -1,3 +1,8 @@
+src/finance_analysis/data.db
+src/finance_analysis/data.db-wal
+src/finance_analysis/data.db-shm
+.venv/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
